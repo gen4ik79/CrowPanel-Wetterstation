@@ -63,3 +63,41 @@ Für die einzelnen Funktionen kommen folgende Softwarekomponenten zum Einsatz:
 - NTP: Synchronisierung der Uhrzeit.
 - Sensirion SHT3x: Kommunikation mit dem Temperatur- und Feuchtigkeitssensor.
 Als Online-Wetterdienst ist Open-Meteo vorgesehen. Die Wetterdaten werden über eine HTTP-Schnittstelle abgerufen und anschließend verarbeitet und auf dem Display dargestellt.
+
+
+
+6: Konfigurationsdatei /config.json
+Die Konfigurationseinstellungen des Systems werden auf der SD-Karte in der Datei /config.json gespeichert. Dadurch bleiben alle Einstellungen dauerhaft erhalten und können bei einem Neustart des Gerätes automatisch wieder eingelesen werden.
+
+Die Datei ist im JSON-Format aufgebaut und in zwei Bereiche unterteilt:
+
+1. WLAN-Einstellungen (wifi)
+
+Dieser Bereich enthält die Zugangsdaten für die Verbindung mit einem WLAN-Netzwerk.
+- ssid: Name des WLAN-Netzwerks.
+- passwort: Passwort des WLAN-Netzwerks.
+2. Zeiteinstellungen (ntp)
+
+Dieser Bereich enthält die Einstellungen für die automatische Zeitsynchronisation über einen NTP-Zeitserver.
+- server: Haupt-NTP-Server.
+- server1: Erster alternativer NTP-Server.
+- server2: Zweiter alternativer NTP-Server.
+- timeZone: Einstellung der lokalen Zeitzone einschließlich Sommer- und Winterzeit.
+
+Beim Start des Gerätes wird die Datei /config.json von der SD-Karte eingelesen. Die darin gespeicherten Werte werden den entsprechenden Systemfunktionen zugewiesen.
+Die WLAN-Einstellungen werden für den Verbindungsaufbau verwendet. Die NTP-Einstellungen dienen zur Synchronisation der Systemzeit und zur korrekten Darstellung der lokalen Uhrzeit.
+Änderungen an den Einstellungen können direkt in der JSON-Datei vorgenommen werden, ohne dass dafür der Programmcode geändert werden muss. Dabei muss die gültige JSON-Syntax eingehalten werden.
+
+
+Beschreibung des Wallpaper-Systems (/wallpaper)
+Die Hintergrundbilder des Systems werden auf der SD-Karte im Ordner /wallpapers gespeichert.
+
+Die Bilder müssen folgende Anforderungen erfüllen:
+- Dateiformat: BMP
+- Farbtiefe: 16 Bit (RGB565)
+- Speicherort: /wallpaper
+Das Programm durchsucht den Ordner /wallpaper automatisch nach verfügbaren Hintergrundbildern.
+
+Die Auswahl des passenden Bildes erfolgt selbstständig durch das Programm. Dabei wird anhand der jeweiligen Situation bzw. der benötigten Darstellung das geeignete Hintergrundbild ausgewählt.
+Es ist somit nicht erforderlich, die Bilddateien fest im Programmcode zu hinterlegen oder die Auswahl manuell vorzunehmen.
+Neue Hintergrundbilder können jederzeit auf die SD-Karte kopiert werden, sofern sie das vorgegebene BMP-Format und die Farbtiefe RGB565 besitzen.
