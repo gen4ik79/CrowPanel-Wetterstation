@@ -55,19 +55,23 @@ Die Startseite beinhaltet eine gut sichtbare digitale Uhr mit Datum und Wochenta
 
 Weitere Bildschirmseiten können zusätzliche Informationen wie Wettervorhersagen, Messwertverläufe und Systemeinstellungen darstellen.
 
-5. Software und Programmierung
-Die Software wird modular mit Visual Studio Code und PlatformIO unter Verwendung des Arduino-Frameworks entwickelt.
-
-Für die einzelnen Funktionen kommen folgende Softwarekomponenten zum Einsatz:
-- Arduino Framework: Steuerung des ESP32-S3.
-- LVGL: Erstellung der grafischen Benutzeroberfläche.
-- ArduinoJson: Verarbeitung der Online-Wetterdaten.
-- WiFi: Aufbau und Verwaltung der WLAN-Verbindung.
-- HTTPClient: Kommunikation mit dem Wetterdienst.
-- NTP: Synchronisierung der Uhrzeit.
-- Sensirion SHT3x: Kommunikation mit dem Temperatur- und Feuchtigkeitssensor.
-Als Online-Wetterdienst ist Open-Meteo vorgesehen. Die Wetterdaten werden über eine HTTP-Schnittstelle abgerufen und anschließend verarbeitet und auf dem Display dargestellt.
-
+5. Verwendete Softwarekomponenten und Bibliotheken
+Für die einzelnen Funktionen des Projekts kommen folgende Softwarekomponenten und Bibliotheken zum Einsatz:
+Softwarekomponente / Bibliothek	Beschreibung
+- Arduino Framework	Steuerung und Programmierung des ESP32-S3 sowie Bereitstellung der grundlegenden Hardwarefunktionen.
+- LVGL	Erstellung und Verwaltung der grafischen Benutzeroberfläche (GUI).
+- ArduinoJson	Einlesen, Verarbeiten und Auswerten von JSON-Daten, insbesondere der Konfiguration und Online-Wetterdaten.
+- WiFi	Aufbau und Verwaltung der WLAN-Verbindung.
+- HTTPClient	HTTP-Kommunikation mit externen Servern und Abruf der Wetterdaten.
+- NTP	Synchronisierung der Systemuhrzeit über einen Zeitserver.
+- Sensirion SHT3x	Kommunikation mit dem SHT3x-Sensor zur Erfassung von Temperatur und Luftfeuchtigkeit.
+- LodePNG	Dekodierung und Kodierung von PNG-Bilddateien.
+Zusätzliche Projektbibliotheken
+Folgende Bibliotheken sind Bestandteil der Projektumgebung:
+- arduino-core-main
+- arduino-i2c-sht3x-master
+- lodepng
+Die Softwarekomponenten übernehmen gemeinsam die Steuerung des ESP32-S3, die Darstellung der Benutzeroberfläche, die Kommunikation mit externen Diensten sowie die Erfassung und Verarbeitung der Sensordaten.
 
 
 6: Konfigurationsdatei /config.json
