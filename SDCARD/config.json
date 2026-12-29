@@ -1,0 +1,21 @@
+{
+  "wifi": {
+    "ssid": "MeinWLAN",
+    "passwort": "MeinPasswort"
+  },
+  "ntp": {
+    "server": "pool.ntp.org",
+    "server1": "time.google.com",
+    "server2": "ptbtime1.ptb.de",
+    "timeZone": "CET-1CEST,M3.5.0,M10.5.0/3"
+  },
+  "wetter": {
+    "weterserverPath": "https://api.example.com/v1/forecast",
+    "latitude": "52.0302",
+    "longitude": "8.5325",
+    "timezone": "Europe/Berlin",
+    "timeformat": "iso8601",
+    "current": "temperature_2m,relative_humidity_2m,weather_code",
+    "hourly": "temperature_2m,precipitation_probability"
+  }
+}
