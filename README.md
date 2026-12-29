@@ -1,6 +1,10 @@
 # CrowPanel-Wetterstation
 CrowPanel Advance 7“ HMI ESP32S3 Wetterstation 
 
+
+
+![CrowPanel-Wetterstation](wetterstation.jpg)
+
 Projektbeschreibung: 
 Intelligente Wetterstation mit Uhr auf Basis des Elecrow CrowPanel 7 Zoll
 1. Projektübersicht
