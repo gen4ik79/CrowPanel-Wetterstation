@@ -71,6 +71,7 @@ Folgende Bibliotheken sind Bestandteil der Projektumgebung:
 - arduino-core-main
 - arduino-i2c-sht3x-master
 - lodepng
+
 Die Softwarekomponenten übernehmen gemeinsam die Steuerung des ESP32-S3, die Darstellung der Benutzeroberfläche, die Kommunikation mit externen Diensten sowie die Erfassung und Verarbeitung der Sensordaten.
 
 
